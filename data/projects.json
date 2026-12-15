@@ -1331,5 +1331,100 @@
     "mostValuableElements": "After the session, most respondents (83.3%, n=12) agreed or strongly agreed that they could identify opportunities to incorporate environmental sustainability into QI work. When asked how the fellows plan to apply the knowledge and tools to their work, fellows noted: \n\n“Moving forward I will use this information to predict future outcome utilizing data to reduce waste” \n\n“Incorporate sustainability principles (directly or indirectly) to our QI initiatives.”",
     "qiIntegration": "No",
     "qiIntegrationComments": ""
+  },
+  {
+    "id": "SEQI-0028",
+    "type": "project",
+    "title": "The Invisible Waste of Medical Oxygen",
+    "photo": "images/seqi-0028.jpg",
+    "photoAlt": "The Invisible Waste of Medical Oxygen",
+    "province": "Alberta",
+    "publishedOn": "15 December 2026",
+    "contactName": "Karlene Haubrich",
+    "email": "karleneguy@gmail.com",
+    "organization": "Conserve Medical Technologies",
+    "department": "Research and Development",
+    "stage": "Work in progress",
+    "healthcareSetting": "Adult inpatient medical-surgical wards.",
+    "description": "In 2024, while working as a bedside nurse and completing Sustainability in Quality Improvement (SusQI) training, I recognized that medical oxygen was often wasted during routine care, contributing to medication waste, unnecessary healthcare costs, environmental impacts and potential patient harm.\n\nThis inspired the development of Conserve Tree™, a cleanable, reusable medical device in development designed to continuously monitor oxygen flow and respiratory rate at the bedside. The project applies the principles of lean clinical pathways and sustainable resource use by making oxygen delivery visible and measurable.\n\nWith federal funding support from the National Research Council of Canada Industrial Research Assistance Program, a working prototype has been developed and evaluated using lung simulator testing. Planned nursing simulation and future clinical validation studies will evaluate clinical, environmental, social and financial outcomes.\n\nThe project was selected for Innovation in Action: The Future of Health and Social Care Project Awards, hosted by the Centre for Sustainable Healthcare in partnership with the Burdett Trust for Nursing.",
+    "cobenefit": "The framework helped me to broaden the project's focus from reducing medical oxygen waste to considering the sustainability of the wider clinical pathway, including appropriate treatment, timely intervention and potentially avoidable hospital-based care.",
+    "cwcAlignment": "Yes",
+    "cwcSpecialtyNames": [
+      "Nursing",
+      "Palliative care",
+      "Respiratory therapy"
+    ],
+    "cwcSpecialties": {
+      "Nursing": [
+        "Don’t use oxygen therapy to treat non-hypoxic dyspnea."
+      ],
+      "Palliative care": [
+        "Don’t use oxygen therapy to treat non-hypoxic dyspnea."
+      ],
+      "Respiratory therapy": [
+        "Don’t use palliative oxygen therapy to treat non-hypoxemic dyspnea unless the patient is exercising."
+      ]
+    },
+    "sustainabilityPrinciples": [
+      "Decarbonization / Depollution"
+    ],
+    "sustainabilityOpportunities": {
+      "prevention": [],
+      "stewardshipAppropriateness": [
+        "Avoid Unnecessary Treatments",
+        "Avoid Unnecessary Hospital-based Care"
+      ],
+      "mitigationDecarbonization": [
+        "Energy",
+        "Travel and Transportation"
+      ],
+      "climateResilienceAdaptation": [],
+      "clinicalSpecialtyTreatmentModality": [
+        "Medications & Pharmacy",
+        "Anesthetic Gases",
+        "Palliative Care"
+      ]
+    },
+    "sustainabilityOpportunityComments": {
+      "prevention": "",
+      "stewardshipAppropriateness": "Making bedside oxygen delivery measurable could support more appropriate oxygen administration and reduce medication waste. Continuous respiratory monitoring could also support earlier nursing intervention, potentially avoiding preventable complications, ICU transfers and prolonged hospital stays.",
+      "mitigationDecarbonization": "Reducing avoidable medical oxygen consumption could decrease the energy required for oxygen production, processing and distribution, as well as the transportation requirements associated with supplying medical oxygen to hospitals.",
+      "climateResilienceAdaptation": "",
+      "clinicalSpecialtyTreatmentModality": "Medical oxygen is a therapeutic medical gas, yet its consumption is not routinely quantified at the bedside. Continuous monitoring could support oxygen stewardship across inpatient settings."
+    },
+    "metrics": {
+      "environmental": [
+        "Planned environmental metrics include modelled greenhouse gas emissions (kg CO₂e) associated with avoidable medical oxygen consumption, informed by published life cycle assessment data (Tariq et al., 2024). Future evaluation may also consider emissions associated with consumable use and avoidable hospital-based care, alongside the environmental footprint of implementing the medical device."
+      ],
+      "activity": [
+        "Planned activity data include total and avoidable medical oxygen consumption (litres), frequency and duration of oxygen disconnections, and duration of unnecessary oxygen delivery. Future clinical studies may also assess healthcare resource utilization, including hospital length of stay and unplanned ICU transfers."
+      ]
+    },
+    "domainsOfQuality": [
+      {
+        "name": "Efficiency",
+        "explanation": "Making oxygen delivery measurable could reduce unnecessary medical oxygen consumption and its associated financial and environmental costs. Earlier recognition of respiratory deterioration could also reduce avoidable resource-intensive care, maximizing the value of existing healthcare resources."
+      },
+      {
+        "name": "Safety",
+        "explanation": "Continuous oxygen and respiratory monitoring could support earlier recognition of oxygen interruptions and respiratory deterioration, reducing the risk of preventable harm associated with delayed recognition and intervention."
+      },
+      {
+        "name": "Timeliness",
+        "explanation": "Continuous monitoring between routine bedside assessments could reduce delays in nursing recognition of respiratory changes, enabling more timely assessment, intervention and escalation of care."
+      },
+      {
+        "name": "Patient-Centredness / Respect",
+        "explanation": "Continuous, non-invasive respiratory monitoring could support individualized care without adding patient-worn monitoring equipment."
+      },
+      {
+        "name": "Effectiveness",
+        "explanation": "Continuous oxygen and respiratory monitoring could support the delivery of clinically indicated oxygen therapy by providing additional information to inform assessment and treatment decisions. Planned clinical validation will evaluate whether the intervention achieves its intended clinical outcomes."
+      },
+      {
+        "name": "Appropriateness",
+        "explanation": "Making oxygen delivery measurable could support clinicians in reassessing ongoing oxygen requirements and identifying unnecessary oxygen administration, helping align treatment with each patient's clinical condition, individual needs and goals of care."
+      }
+    ]
   }
 ]
